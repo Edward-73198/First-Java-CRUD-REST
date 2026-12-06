@@ -7,6 +7,8 @@ import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
+import java.util.HashMap;
+import java.util.Map;
 
 @RestController
 @RequestMapping("/api/customers")
@@ -66,5 +68,19 @@ public class CustomerController {
         customerService.deleteCustomer(id);
 
         return ResponseEntity.noContent().build();
+    }
+
+    @GetMapping("/statistics")
+    public Map<String, Object> getStatistics() {
+
+        Map<String, Object> statistics = new HashMap<>();
+
+        statistics.put("totalCustomers",
+                customerService.getAllCustomers().size());
+
+        statistics.put("contributorStudentId",
+                "73198");
+
+        return statistics;
     }
 }
