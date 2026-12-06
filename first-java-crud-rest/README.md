@@ -68,7 +68,7 @@ Documentation
 Screenshots of the application and API testing are available in the doc directory.
 
 Pull Requests
-Partner Pull Request:
+Partner Pull Request: Collaboration Contribution by Runako Mapfungautsi 73414S 
 
 Add link after merge
 My Pull Request to partner repository:
