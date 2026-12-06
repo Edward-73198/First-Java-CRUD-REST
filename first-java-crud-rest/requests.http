@@ -1,0 +1,41 @@
+### GET all customers
+GET http://localhost:8080/api/customers
+
+###
+
+### GET customer by ID
+GET http://localhost:8080/api/customers/1
+
+###
+
+### Filter by name
+GET http://localhost:8080/api/customers?name=John
+
+###
+
+### Create customer
+POST http://localhost:8080/api/customers
+Content-Type: application/json
+
+{
+  "firstName": "Tom",
+  "lastName": "Brown",
+  "email": "tom@test.com"
+}
+
+###
+
+### Update customer
+PUT http://localhost:8080/api/customers/1
+Content-Type: application/json
+
+{
+  "firstName": "John",
+  "lastName": "Updated",
+  "email": "new@test.com"
+}
+
+###
+
+### Delete customer
+DELETE http://localhost:8080/api/customers/2
